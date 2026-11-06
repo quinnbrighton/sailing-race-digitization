@@ -1,0 +1,7 @@
+path: /path/to/workspace/sam3_autolabel/output
+train: images
+val: images
+nc: 2
+names:
+  0: sailboat
+  1: motorboat

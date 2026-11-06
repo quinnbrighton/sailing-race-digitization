@@ -1,0 +1,51 @@
+{
+  "bow": [
+    -1.258273213790763,
+    0.0,
+    0.15594330486610924
+  ],
+  "stern": [
+    2.9277,
+    0.0,
+    -0.21366214156744093
+  ],
+  "base": [
+    0.1031,
+    0.0,
+    0.48777009067861266
+  ],
+  "tip": [
+    0.4329,
+    0.0,
+    5.9434
+  ],
+  "dims": {
+    "hull_l": 4.186,
+    "beam": 1.63,
+    "bow_frac": 0.3,
+    "boom_z": 0.9537,
+    "mast_top_z": 5.9,
+    "stern_drop": 0.15,
+    "mast_rake_deg": 3.459,
+    "pitch_deg": 3.0,
+    "float_z": 0.09,
+    "freeboard_bow": 0.46,
+    "freeboard_mid": 0.33,
+    "freeboard_stern": 0.3,
+    "canoe_draft": 0.1878,
+    "displacement_kg": 233.6,
+    "main_drop": 0.3048,
+    "roach": 0.0,
+    "rudder": {
+      "_source": "above-waterline block MEASURED off SAM's mask aft of the user's traced transom, un-projected onto the centreline plane: 0.242 m (9.5 in) aft of the transom, 0.403 m (15.9 in) tall from +0.047 m. Submerged blade bounded by I420 rule C.8.3(a): no part more than 540 mm below the hull datum point, leading edge not forward of the vertical through it. Thickness from E.3.2 (16-20 mm). Club 420 C.6.2: always raced fully down, so this is the only configuration.",
+      "head_chord": 0.242,
+      "head_z_lo": 0.047,
+      "head_z_hi": 0.45,
+      "below_hdp": 0.54,
+      "tip_chord": 0.15,
+      "thickness": 0.018
+    },
+    "sail_class": "c420"
+  },
+  "source": "TWO CLASSES RACE IN THIS FOOTAGE. International/Club 420: LOA 4.20 class, 4.186 as lofted; beam 1.63; 515 lb all-up as calibrated earlier. Sails come from sail_geometry.set_class('c420'). The rig geometry (boom height above the deck, rake, 1 ft main drop) is shared between the two -- only the hull and the sails differ, because only those are published per class. Previous history: fit_server.py, calibrated by eye against footage (user, 2026-09-19) ; beam corrected 1.50->1.63 (I420 class), sails rebuilt from class rules 2026-10-16 ; hull given real freeboard/draft from the waterline (was lofted 0.42 down from the keypoints, 90% submerged) ; canoe_draft 0.158 solved from 400 lb (181 kg) all-up displacement, not assumed ; boom lowered 8in and mast raked 3deg aft (user, 2026-10"
+}

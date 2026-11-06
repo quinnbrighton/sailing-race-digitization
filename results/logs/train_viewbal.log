@@ -1,0 +1,18 @@
+11568 crops, 1150 excluded -> sampling 10418
+initialised BACKBONE from teacher-only snapshot ../harvest_run/ibot_snaps/ibot_chain_s08000.pt (its step 8000); heads and projector fresh
+step     0  loss 16.295  cls 15.418  patch 15.228  H_teacher 7.14  H_student 8.13 (lnK 8.32)  |bottleneck| 3.518  corr 0.972 matched 0.16  mom 0.9960  4s
+saved ../harvest_run/ibot_viewbal.pt at step 500
+step   500  loss 13.302  cls 12.472  patch 12.774  H_teacher 6.03  H_student 7.02 (lnK 8.32)  |bottleneck| 4.707  corr 0.679 matched 0.14  mom 0.9965  252s
+saved ../harvest_run/ibot_viewbal.pt at step 1000
+step  1000  loss 7.395  cls 6.263  patch 7.231  H_teacher 2.87  H_student 4.28 (lnK 8.32)  |bottleneck| 6.145  corr 0.648 matched 0.16  mom 0.9970  482s
+saved ../harvest_run/ibot_viewbal.pt at step 1500
+step  1500  loss 5.285  cls 3.766  patch 5.615  H_teacher 1.76  H_student 2.94 (lnK 8.32)  |bottleneck| 5.948  corr 0.595 matched 0.18  mom 0.9975  711s
+saved ../harvest_run/ibot_viewbal.pt at step 2000
+step  2000  loss 4.747  cls 3.430  patch 5.014  H_teacher 1.54  H_student 2.37 (lnK 8.32)  |bottleneck| 5.966  corr 0.525 matched 0.16  mom 0.9980  941s
+saved ../harvest_run/ibot_viewbal.pt at step 2500
+step  2500  loss 4.729  cls 3.069  patch 5.294  H_teacher 1.15  H_student 2.24 (lnK 8.32)  |bottleneck| 5.754  corr 0.547 matched 0.15  mom 0.9985  1171s
+saved ../harvest_run/ibot_viewbal.pt at step 3000
+step  3000  loss 4.036  cls 1.711  patch 5.308  H_teacher 0.75  H_student 1.38 (lnK 8.32)  |bottleneck| 5.971  corr 0.527 matched 0.16  mom 0.9990  1400s
+saved ../harvest_run/ibot_viewbal.pt at step 3500
+step  3500  loss 4.102  cls 1.970  patch 5.219  H_teacher 0.91  H_student 1.51 (lnK 8.32)  |bottleneck| 5.607  corr 0.507 matched 0.17  mom 0.9995  1630s
+saved ../harvest_run/ibot_viewbal.pt at step 4000

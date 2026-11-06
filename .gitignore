@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+.env
+*.token
+*_token.txt

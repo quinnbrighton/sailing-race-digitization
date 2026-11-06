@@ -1,0 +1,18 @@
+initialised BACKBONE from teacher-only snapshot ../harvest_run/ibot_snaps/ibot_chain_s08000.pt (its step 8000); heads and projector fresh
+geometry pairs: 542 pinned views, p = 0.3
+step     0  loss 17.934  cls 15.666  patch 15.227  H_teacher 7.08  H_student 8.12 (lnK 8.32)  |bottleneck| 3.557  corr 2.488 matched 0.09  mom 0.9960  4s
+saved ../harvest_run/ibot_geo.pt at step 500
+step   500  loss 14.012  cls 14.691  patch 10.392  H_teacher 6.98  H_student 7.66 (lnK 8.32)  |bottleneck| 7.641  corr 1.471 matched 0.07  mom 0.9965  244s
+saved ../harvest_run/ibot_geo.pt at step 1000
+step  1000  loss 10.903  cls 12.003  patch 6.949  H_teacher 5.68  H_student 6.20 (lnK 8.32)  |bottleneck| 10.194  corr 1.427 matched 0.10  mom 0.9970  487s
+saved ../harvest_run/ibot_geo.pt at step 1500
+step  1500  loss 10.763  cls 12.682  patch 5.553  H_teacher 6.19  H_student 6.51 (lnK 8.32)  |bottleneck| 10.979  corr 1.646 matched 0.08  mom 0.9975  730s
+saved ../harvest_run/ibot_geo.pt at step 2000
+step  2000  loss 10.771  cls 12.760  patch 5.510  H_teacher 6.01  H_student 6.58 (lnK 8.32)  |bottleneck| 11.970  corr 1.636 matched 0.10  mom 0.9980  973s
+saved ../harvest_run/ibot_geo.pt at step 2500
+step  2500  loss 9.082  cls 10.255  patch 5.337  H_teacher 4.67  H_student 5.16 (lnK 8.32)  |bottleneck| 10.677  corr 1.286 matched 0.09  mom 0.9985  1215s
+saved ../harvest_run/ibot_geo.pt at step 3000
+step  3000  loss 9.207  cls 10.509  patch 5.079  H_teacher 5.01  H_student 5.66 (lnK 8.32)  |bottleneck| 10.239  corr 1.413 matched 0.09  mom 0.9990  1457s
+saved ../harvest_run/ibot_geo.pt at step 3500
+step  3500  loss 9.720  cls 11.740  patch 4.839  H_teacher 5.49  H_student 5.77 (lnK 8.32)  |bottleneck| 10.476  corr 1.431 matched 0.08  mom 0.9995  1699s
+saved ../harvest_run/ibot_geo.pt at step 4000

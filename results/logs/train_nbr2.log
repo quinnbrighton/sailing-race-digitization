@@ -1,0 +1,69 @@
+11568 crops, 4260 excluded -> sampling 7308
+~/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+~/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+~/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+~/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+~/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+~/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/path/to/conda/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+initialised from ibot_nbr_full_s02000.pt (its step 2000); schedule starts at 0
+/path/to/workspace/harvest_run/../sam3_autolabel/ibot_boats.py:347: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=a.amp)
+flow cache indexed by its own 8450 pairs; all 7667 needed pairs present
+flow cache: 8450 adjacent pairs
+track pairs: 6782/11568 crops have another frame of the same boat
+geo3d region ids: 32 regions + water
+region adjacency: 58 neighbour pairs
+geo3d heading bins (deg: views, sample share): 0: 4 0.03  30: 150 0.20  60: 163 0.21  90: 64 0.13  120: 126 0.18  150: 1 0.02  210: 11 0.05  240: 12 0.06  270: 15 0.06  300: 8 0.05
+geo3d pairs: 554 fitted FJ views, p = 0.5, sigma 0.25 m
+step     0  loss 17.795  cls 9.917  patch 3.830  H_teacher 4.40  H_student 5.15 (lnK 8.32)  |bottleneck| 9.874  corr 0.816 matched 0.11  geo3d 4.659  misfire-pen 0.010 misfire 0.07  region 5.345 region-nn-acc 0.83  mom 0.9960  4s
+step    50  loss 18.840  cls 11.901  patch 4.004  H_teacher 5.60  H_student 5.91 (lnK 8.32)  |bottleneck| 12.834  corr 0.844 matched 0.06  geo3d 4.576  misfire-pen 0.007 misfire 0.05  region 5.396 region-nn-acc 0.80  mom 0.9961  30s
+step   100  loss 17.807  cls 10.283  patch 3.791  H_teacher 4.65  H_student 4.95 (lnK 8.32)  |bottleneck| 11.889  corr 0.737 matched 0.10  geo3d 4.588  misfire-pen 0.011 misfire 0.05  region 5.340 region-nn-acc 0.81  mom 0.9962  55s
+step   150  loss 18.313  cls 10.972  patch 3.917  H_teacher 5.44  H_student 5.55 (lnK 8.32)  |bottleneck| 13.209  corr 0.822 matched 0.11  geo3d 4.635  misfire-pen 0.007 misfire 0.05  region 5.346 region-nn-acc 0.82  mom 0.9963  81s
+step   200  loss 16.927  cls 8.695  patch 3.676  H_teacher 4.02  H_student 4.42 (lnK 8.32)  |bottleneck| 11.335  corr 0.635 matched 0.11  geo3d 4.652  misfire-pen 0.006 misfire 0.05  region 5.398 region-nn-acc 0.83  mom 0.9964  107s
+step   250  loss 16.646  cls 7.355  patch 3.863  H_teacher 3.68  H_student 4.18 (lnK 8.32)  |bottleneck| 12.037  corr 0.763 matched 0.11  geo3d 4.711  misfire-pen 0.010 misfire 0.07  region 5.467 region-nn-acc 0.83  mom 0.9965  133s
+step   300  loss 18.246  cls 11.452  patch 3.624  H_teacher 5.67  H_student 5.89 (lnK 8.32)  |bottleneck| 12.983  corr 0.812 matched 0.09  geo3d 4.508  misfire-pen 0.009 misfire 0.06  region 5.302 region-nn-acc 0.83  mom 0.9966  159s
+step   350  loss 17.967  cls 10.233  patch 3.769  H_teacher 4.81  H_student 5.33 (lnK 8.32)  |bottleneck| 9.524  corr 0.815 matched 0.14  geo3d 4.507  misfire-pen 0.006 misfire 0.05  region 5.587 region-nn-acc 0.85  mom 0.9967  184s
+step   400  loss 18.453  cls 11.101  patch 3.911  H_teacher 5.47  H_student 5.70 (lnK 8.32)  |bottleneck| 10.771  corr 0.869 matched 0.12  geo3d 4.615  misfire-pen 0.010 misfire 0.06  region 5.360 region-nn-acc 0.82  mom 0.9968  210s
+step   450  loss 18.554  cls 11.255  patch 4.143  H_teacher 5.53  H_student 5.69 (lnK 8.32)  |bottleneck| 11.313  corr 0.834 matched 0.09  geo3d 4.614  misfire-pen 0.007 misfire 0.04  region 5.337 region-nn-acc 0.80  mom 0.9969  236s
+saved ibot_nbr2.pt at step 500
+step   500  loss 17.528  cls 8.974  patch 4.307  H_teacher 4.39  H_student 4.53 (lnK 8.32)  |bottleneck| 10.432  corr 0.741 matched 0.09  geo3d 4.669  misfire-pen 0.012 misfire 0.06  region 5.362 region-nn-acc 0.81  mom 0.9970  262s
+step   550  loss 17.848  cls 9.866  patch 4.468  H_teacher 4.80  H_student 4.93 (lnK 8.32)  |bottleneck| 10.610  corr 0.703 matched 0.08  geo3d 4.619  misfire-pen 0.005 misfire 0.04  region 5.304 region-nn-acc 0.80  mom 0.9971  288s
+step   600  loss 17.818  cls 10.022  patch 4.311  H_teacher 4.81  H_student 5.02 (lnK 8.32)  |bottleneck| 11.409  corr 0.673 matched 0.08  geo3d 4.605  misfire-pen 0.006 misfire 0.04  region 5.315 region-nn-acc 0.82  mom 0.9972  314s
+step   650  loss 18.884  cls 11.338  patch 4.636  H_teacher 5.58  H_student 5.59 (lnK 8.32)  |bottleneck| 10.418  corr 0.886 matched 0.09  geo3d 4.614  misfire-pen 0.007 misfire 0.05  region 5.329 region-nn-acc 0.81  mom 0.9973  340s
+step   700  loss 17.875  cls 9.493  patch 4.367  H_teacher 4.73  H_student 4.85 (lnK 8.32)  |bottleneck| 10.466  corr 0.908 matched 0.09  geo3d 4.604  misfire-pen 0.011 misfire 0.07  region 5.327 region-nn-acc 0.81  mom 0.9974  365s
+step   750  loss 18.679  cls 11.993  patch 4.209  H_teacher 5.95  H_student 6.02 (lnK 8.32)  |bottleneck| 12.304  corr 0.778 matched 0.06  geo3d 4.483  misfire-pen 0.005 misfire 0.03  region 5.270 region-nn-acc 0.82  mom 0.9975  391s
+step   800  loss 18.670  cls 10.966  patch 4.941  H_teacher 5.39  H_student 5.52 (lnK 8.32)  |bottleneck| 10.621  corr 0.693 matched 0.07  geo3d 4.638  misfire-pen 0.006 misfire 0.06  region 5.321 region-nn-acc 0.81  mom 0.9976  417s
+step   850  loss 17.705  cls 8.881  patch 4.846  H_teacher 4.42  H_student 4.56 (lnK 8.32)  |bottleneck| 9.373  corr 0.808 matched 0.13  geo3d 4.573  misfire-pen 0.009 misfire 0.05  region 5.374 region-nn-acc 0.82  mom 0.9977  443s
+step   900  loss 17.845  cls 9.545  patch 4.856  H_teacher 4.76  H_student 5.04 (lnK 8.32)  |bottleneck| 10.657  corr 0.796 matched 0.07  geo3d 4.505  misfire-pen 0.007 misfire 0.05  region 5.278 region-nn-acc 0.82  mom 0.9978  469s
+step   950  loss 19.562  cls 13.025  patch 4.618  H_teacher 6.49  H_student 6.55 (lnK 8.32)  |bottleneck| 12.524  corr 0.714 matched 0.07  geo3d 4.612  misfire-pen 0.008 misfire 0.04  region 5.339 region-nn-acc 0.81  mom 0.9979  495s
+saved ibot_nbr2.pt at step 1000
+step  1000  loss 18.383  cls 9.944  patch 5.084  H_teacher 4.93  H_student 5.05 (lnK 8.32)  |bottleneck| 9.199  corr 0.751 matched 0.10  geo3d 4.625  misfire-pen 0.012 misfire 0.07  region 5.373 region-nn-acc 0.80  mom 0.9980  521s
+step  1050  loss 19.073  cls 10.977  patch 5.485  H_teacher 5.27  H_student 5.55 (lnK 8.32)  |bottleneck| 9.941  corr 0.828 matched 0.08  geo3d 4.635  misfire-pen 0.007 misfire 0.04  region 5.311 region-nn-acc 0.81  mom 0.9981  547s
+step  1100  loss 18.042  cls 9.516  patch 5.095  H_teacher 4.68  H_student 4.91 (lnK 8.32)  |bottleneck| 10.395  corr 0.740 matched 0.09  geo3d 4.619  misfire-pen 0.007 misfire 0.04  region 5.311 region-nn-acc 0.82  mom 0.9982  573s
+step  1150  loss 18.971  cls 11.031  patch 5.550  H_teacher 5.48  H_student 5.46 (lnK 8.32)  |bottleneck| 10.444  corr 0.759 matched 0.07  geo3d 4.581  misfire-pen 0.007 misfire 0.05  region 5.270 region-nn-acc 0.83  mom 0.9983  599s
+step  1200  loss 18.424  cls 10.234  patch 5.252  H_teacher 5.00  H_student 5.32 (lnK 8.32)  |bottleneck| 9.801  corr 0.687 matched 0.09  geo3d 4.554  misfire-pen 0.007 misfire 0.04  region 5.372 region-nn-acc 0.82  mom 0.9984  625s
+step  1250  loss 19.177  cls 11.192  patch 5.393  H_teacher 5.47  H_student 5.70 (lnK 8.32)  |bottleneck| 10.908  corr 0.842 matched 0.09  geo3d 4.604  misfire-pen 0.010 misfire 0.05  region 5.335 region-nn-acc 0.81  mom 0.9985  651s
+step  1300  loss 18.797  cls 10.785  patch 5.632  H_teacher 5.16  H_student 5.29 (lnK 8.32)  |bottleneck| 11.389  corr 0.645 matched 0.07  geo3d 4.596  misfire-pen 0.008 misfire 0.05  region 5.266 region-nn-acc 0.79  mom 0.9986  677s
+step  1350  loss 19.360  cls 12.025  patch 5.331  H_teacher 5.95  H_student 6.06 (lnK 8.32)  |bottleneck| 10.752  corr 0.799 matched 0.08  geo3d 4.565  misfire-pen 0.006 misfire 0.04  region 5.255 region-nn-acc 0.82  mom 0.9987  702s
+step  1400  loss 19.225  cls 12.036  patch 5.206  H_teacher 5.92  H_student 5.93 (lnK 8.32)  |bottleneck| 10.468  corr 0.640 matched 0.06  geo3d 4.581  misfire-pen 0.009 misfire 0.04  region 5.297 region-nn-acc 0.81  mom 0.9988  728s
+step  1450  loss 16.828  cls 7.517  patch 4.662  H_teacher 3.75  H_student 3.99 (lnK 8.32)  |bottleneck| 10.542  corr 0.767 matched 0.12  geo3d 4.566  misfire-pen 0.008 misfire 0.06  region 5.329 region-nn-acc 0.83  mom 0.9989  754s
+saved ibot_nbr2.pt at step 1500
+step  1500  loss 19.337  cls 12.101  patch 5.167  H_teacher 5.98  H_student 6.18 (lnK 8.32)  |bottleneck| 11.146  corr 0.876 matched 0.08  geo3d 4.513  misfire-pen 0.005 misfire 0.04  region 5.262 region-nn-acc 0.82  mom 0.9990  781s
+step  1550  loss 19.333  cls 12.547  patch 4.980  H_teacher 5.94  H_student 6.25 (lnK 8.32)  |bottleneck| 10.439  corr 0.759 matched 0.09  geo3d 4.526  misfire-pen 0.005 misfire 0.03  region 5.240 region-nn-acc 0.82  mom 0.9991  806s
+step  1600  loss 17.478  cls 8.354  patch 4.961  H_teacher 4.16  H_student 4.27 (lnK 8.32)  |bottleneck| 10.246  corr 0.834 matched 0.11  geo3d 4.544  misfire-pen 0.008 misfire 0.04  region 5.363 region-nn-acc 0.84  mom 0.9992  832s
+step  1650  loss 17.520  cls 8.369  patch 5.059  H_teacher 4.16  H_student 4.21 (lnK 8.32)  |bottleneck| 10.444  corr 0.789 matched 0.11  geo3d 4.607  misfire-pen 0.010 misfire 0.06  region 5.309 region-nn-acc 0.81  mom 0.9993  858s
+step  1700  loss 17.527  cls 7.875  patch 5.146  H_teacher 3.90  H_student 3.90 (lnK 8.32)  |bottleneck| 9.996  corr 0.872 matched 0.12  geo3d 4.661  misfire-pen 0.008 misfire 0.04  region 5.400 region-nn-acc 0.82  mom 0.9994  884s
+step  1750  loss 18.768  cls 10.993  patch 5.262  H_teacher 5.46  H_student 5.73 (lnK 8.32)  |bottleneck| 11.496  corr 0.771 matched 0.10  geo3d 4.542  misfire-pen 0.005 misfire 0.04  region 5.274 region-nn-acc 0.83  mom 0.9995  910s
+step  1800  loss 18.714  cls 11.051  patch 4.882  H_teacher 5.43  H_student 5.58 (lnK 8.32)  |bottleneck| 10.170  corr 0.904 matched 0.05  geo3d 4.552  misfire-pen 0.005 misfire 0.05  region 5.239 region-nn-acc 0.82  mom 0.9996  936s
+step  1850  loss 18.538  cls 10.649  patch 4.996  H_teacher 5.12  H_student 5.24 (lnK 8.32)  |bottleneck| 10.367  corr 0.766 matched 0.07  geo3d 4.646  misfire-pen 0.006 misfire 0.04  region 5.246 region-nn-acc 0.83  mom 0.9997  961s
+step  1900  loss 17.276  cls 7.791  patch 5.101  H_teacher 3.89  H_student 4.06 (lnK 8.32)  |bottleneck| 10.158  corr 0.807 matched 0.12  geo3d 4.535  misfire-pen 0.007 misfire 0.04  region 5.421 region-nn-acc 0.84  mom 0.9998  987s
+step  1950  loss 18.011  cls 9.374  patch 5.196  H_teacher 4.66  H_student 4.75 (lnK 8.32)  |bottleneck| 9.817  corr 0.781 matched 0.12  geo3d 4.512  misfire-pen 0.008 misfire 0.04  region 5.348 region-nn-acc 0.84  mom 0.9999  1013s
+saved ibot_nbr2.pt at step 2000

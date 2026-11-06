@@ -1,0 +1,295 @@
+seed 30600 (race 8.5 min)
+  chunk 1 (race 8.8 min): 396 of 484 labels, buoys bad 0.00, agree 0.97, reversals 0.0 -> PASS
+  chunk 2 (race 9.1 min): 0 of 650 labels, buoys bad 0.22, agree 0.89, reversals 0.0 -> fail
+  camera cut at race 9.6 min
+  chunk 3a (pre-cut, 24 frames): 220 of 345 labels, buoys bad 0.00, agree 0.84, reversals 0.0 -> PASS
+  chunk 3 (post-cut): 0 of 263 labels, buoys bad 1.00, agree 0.55, reversals 0.0 -> fail
+  cut NOT stitched: best consensus 0 boats (need 3); pre 16, post 5 boats, 5 identity candidates
+  stitch failed -> stop
+EXTEND DONE 30600
+seed 162000 (race 45.0 min)
+  chunk 1 (race 45.3 min): 0 of 202 labels, buoys bad 0.40, agree 0.93, reversals 0.0 -> fail
+  camera cut at race 45.78 min
+  chunk 2a (pre-cut, 22 frames):  -> fail
+  chunk 2 (post-cut): pipeline failed -> fail
+  
+  stitch failed -> stop
+EXTEND DONE 162000
+seed 189600 (race 52.67 min)
+seed 189600 (race 52.67 min)
+--- restarted with continuation prior
+  chunk 1 (race 52.97 min): 0 of 175 labels, buoys bad 0.20, agree 1.00, reversals 0.0 -> fail
+  chunk 2 (race 53.27 min):  -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 189600
+seed 965400 (race 268.17 min)
+  chunk 1 (race 268.47 min): 191 of 231 labels, buoys bad 0.00, agree 0.97, reversals 0.0 -> PASS
+  chunk 2 (race 268.77 min): 216 of 254 labels, buoys bad 0.00, agree 0.98, reversals 0.0 -> PASS
+  chunk 3 (race 269.07 min): 0 of 261 labels, buoys bad 0.50, agree 0.76, reversals 12.0 -> fail
+  chunk 4 (race 269.37 min): 74 of 228 labels, buoys bad 0.00, agree 0.87, reversals 0.0 -> PASS
+  chunk 5 (race 269.67 min):  -> fail
+  chunk 6 (race 269.97 min):  -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 965400
+seed 144600 (race 40.17 min)
+  camera cut at race 40.79 min
+  chunk 1a (pre-cut, 38 frames): 219 of 236 labels, buoys bad 0.00, agree 0.95, reversals 0.0 -> PASS
+  chunk 1 (post-cut): 0 of 253 labels, buoys bad 0.33, agree 0.87, reversals 0.0 -> fail
+  cut stitched: 4 of 6 post-cut boats matched (pre-cut 8), rotation -37 deg, scale 0.62, residual 0.7 m
+  chunk 2 (race 41.09 min): 0 of 288 labels, buoys bad 0.33, agree 0.85, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 144600
+ALL EXTENSIONS DONE
+=== round 2: continuation prior + carried chunks
+seed 965400 (race 268.17 min)
+--- round 2 restarted (relative mast filter, carry only after a good chunk)
+=== round 2: continuation prior + carried chunks
+seed 29400 (race 8.17 min)
+  chunk 1 (race 8.47 min): 0 of 432 labels, buoys bad 0.14, agree 0.98, reversals 0.0 -> fail
+  chunk 2 (race 8.77 min): 0 of 451 labels, buoys bad 0.25, agree 0.98, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 29400
+seed 941400 (race 261.5 min)
+  chunk 1 (race 261.8 min): 0 of 195 labels, buoys bad 0.50, agree 0.81, reversals 0.0 -> fail
+  chunk 2 (race 262.1 min): 134 of 144 labels, buoys bad 0.00, agree 0.93, reversals 0.0 -> PASS
+  chunk 3 (race 262.4 min): 0 of 173 labels, buoys bad 0.70, agree 0.80, reversals 3.2 -> fail
+  chunk 4 (race 262.7 min): 0 of 262 labels, buoys bad 0.50, agree 0.63, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 941400
+seed 1057200 (race 293.67 min)
+  chunk 1 (race 293.97 min): 78 of 86 labels, buoys bad 0.00, agree 0.98, reversals 0.0 -> PASS
+  chunk 2 (race 294.27 min): 0 of 79 labels, buoys bad 1.00, agree 0.99, reversals 0.0 -> fail
+    -> carried (no buoys; DINO agrees, realistic turns) 1/2
+  chunk 3 (race 294.57 min):  -> fail
+  chunk 4 (race 294.87 min):  -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 1057200
+seed 232200 (race 64.5 min)
+  chunk 1 (race 64.8 min): 0 of 295 labels, buoys bad 0.12, agree 0.88, reversals 0.0 -> fail
+  chunk 2 (race 65.1 min): 0 of 171 labels, buoys bad 1.00, agree 0.81, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 232200
+seed 675600 (race 187.67 min)
+  chunk 1 (race 187.97 min): 0 of 82 labels, buoys bad 0.38, agree 0.92, reversals 3.1 -> fail
+  camera cut at race 188.37 min
+  chunk 2a (pre-cut, 12 frames): labels: 0 of 0 (solve stopped early: too few boats or a failed stage) -> fail
+  chunk 2 (post-cut): 0 of 197 labels, buoys bad 0.33, agree 0.96, reversals 0.0 -> fail
+  
+  stitch failed -> stop
+EXTEND DONE 675600
+ALL EXTENSIONS DONE
+=== backward extensions
+seed 965400 backward (race 268.17 min)
+  chunk b1 (race 267.87 min): 0 of 149 labels, buoys bad 0.50, agree 0.99, reversals 0.0 -> fail
+  chunk b2 (race 267.57 min): 0 of 179 labels, buoys bad 0.33, agree 0.87, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+BACK DONE 965400
+seed 144600 backward (race 40.17 min)
+  chunk b1 (race 39.87 min): 204 of 221 labels, buoys bad 0.00, agree 0.98, reversals 0.0 -> PASS
+  chunk b2 (race 39.57 min): 0 of 209 labels, buoys bad 0.67, agree 0.93, reversals 0.0 -> fail
+  chunk b3 (race 39.27 min): 0 of 130 labels, buoys bad 1.00, agree 0.46, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+BACK DONE 144600
+seed 189600 backward (race 52.67 min)
+  chunk b1 (race 52.37 min): 187 of 227 labels, buoys bad 0.00, agree 0.97, reversals 0.0 -> PASS
+  chunk b2 (race 52.07 min): 155 of 223 labels, buoys bad 0.00, agree 0.99, reversals 0.0 -> PASS
+  chunk b3 (race 51.77 min): 0 of 322 labels, buoys bad 0.25, agree 0.75, reversals 12.0 -> fail
+  chunk b4 (race 51.47 min): 0 of 265 labels, buoys bad 1.00, agree 0.52, reversals 13.7 -> fail
+  two failing chunks in a row -> stop
+BACK DONE 189600
+ALL BACK DONE
+=== resumes with near-miss retry
+seed 29400 (race 8.17 min)
+  chunk 2 (race 8.77 min): 0 of 451 labels, buoys bad 0.25, agree 0.98, reversals 0.0 -> fail
+    retry 0.5 s later: 0 of 469 labels, buoys bad 0.20, agree 0.99, reversals 0.0 -> fail
+  chunk 3 (race 9.07 min): 0 of 641 labels, buoys bad 0.43, agree 0.92, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 29400
+seed 232200 (race 64.5 min)
+  chunk 1 (race 64.8 min): labels: 0 of 0 (solve stopped early: too few boats or a failed stage) -> fail
+Terminated
+QUEUE3 DONE
+=== near-miss segment re-solves
+seg 945600: 0 of 249 labels, buoys bad 1.00, agree 0.96, reversals 0.0
+seg 24000: 122 of 185 labels, buoys bad 0.00, agree 0.98, reversals 0.0
+=== redo with the right video
+ext_29400_1: 0 of 432 labels, buoys bad 0.14, agree 0.98, reversals 0.0
+seg 945600: 0 of 249 labels, buoys bad 0.12, agree 0.95, reversals 0.0
+seg 24000: 0 of 185 labels, buoys bad 0.18, agree 0.98, reversals 0.0
+seg 427200: 0 of 178 labels, buoys bad 0.80, agree 0.86, reversals 0.0
+seg 452400: 178 of 249 labels, buoys bad 0.00, agree 0.91, reversals 0.0
+seg 829200: 0 of 212 labels, buoys bad 0.00, agree 0.94, reversals 1.5
+seg 946800: 188 of 256 labels, buoys bad 0.00, agree 0.95, reversals 0.0
+seg 213000: 208 of 260 labels, buoys bad 0.00, agree 0.98, reversals 0.0
+seg 25800: 296 of 357 labels, buoys bad 0.00, agree 0.91, reversals 0.0
+seg 32400: 0 of 621 labels, buoys bad 0.43, agree 0.88, reversals 3.1
+=== 232200 resume
+seed 232200 (race 64.5 min)
+  chunk 1 (race 64.8 min): 189 of 295 labels, buoys bad 0.00, agree 0.87, reversals 0.0 -> PASS
+  chunk 2 (race 65.1 min): 0 of 171 labels, buoys bad 1.00, agree 0.79, reversals 0.0 -> fail
+  chunk 3 (race 65.4 min): 0 of 72 labels, buoys bad 0.00, agree 0.70, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 232200
+REDO VIDEO DONE
+=== robust buoy pass on remaining near-misses
+ext_29400_1: robust buoy pass: dropping 1 of 7 buoys (moved: not buoys), re-solving 374 of 432 labels, buoys bad 0.00, agree 0.98, reversals 0.0 
+ext_29400_2: robust buoy pass: dropping 2 of 8 buoys (moved: not buoys), re-solving 8 of 451 labels, buoys bad 0.00, agree 0.99, reversals 0.0 
+ext_30600_2: robust buoy pass: dropping 2 of 9 buoys (moved: not buoys), re-solving 0 of 650 labels, buoys bad 0.14, agree 0.91, reversals 0.0 
+ext_189600_1: 136 of 175 labels, buoys bad 0.00, agree 1.00, reversals 0.0 
+seg 24000: robust buoy pass: dropping 3 of 17 buoys (moved: not buoys), re-solving 115 of 185 labels, buoys bad 0.00, agree 0.98, reversals 0.0 
+seg 233400: robust buoy pass: dropping 1 of 5 buoys (moved: not buoys), re-solving 242 of 301 labels, buoys bad 0.00, agree 0.81, reversals 0.0 
+seg 342600: robust buoy pass: dropping 1 of 5 buoys (moved: not buoys), re-solving 0 of 719 labels, buoys bad 0.00, agree 0.74, reversals 0.0 
+seg 346800: robust buoy pass: dropping 2 of 7 buoys (moved: not buoys), re-solving 0 of 270 labels, buoys bad 0.40, agree 0.77, reversals 0.0 
+ROBUST QUEUE DONE
+=== round 3: robust-pass seeds
+seed 25800 (race 7.17 min)
+  chunk 1 (race 7.47 min): 230 of 335 labels, buoys bad 0.00, agree 0.91, reversals 0.0 -> PASS
+  chunk 2 (race 7.77 min): 283 of 421 labels, buoys bad 0.00, agree 0.94, reversals 0.0 -> PASS
+  chunk 3 (race 8.07 min): 358 of 453 labels, buoys bad 0.09, agree 0.95, reversals 0.0 -> PASS
+  chunk 4 (race 8.37 min): 326 of 439 labels, buoys bad 0.08, agree 0.94, reversals 0.0 -> PASS
+  chunk 5 (race 8.67 min): 0 of 436 labels, buoys bad 0.17, agree 0.95, reversals 0.0 -> fail
+    retry 0.5 s later: 310 of 426 labels, buoys bad 0.10, agree 0.98, reversals 0.0 -> PASS
+  chunk 6 (race 8.97 min): 0 of 590 labels, buoys bad 0.75, agree 0.92, reversals 0.0 -> fail
+  chunk 7 (race 9.27 min): 0 of 643 labels, buoys bad 1.00, agree 0.32, reversals 4.3 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 25800
+seed 945600 (race 262.67 min)
+b12: continuation prior: 13 boats, 288 boat-frames from ext_25800_5 frames 15..39 323 of 484 labels, buoys bad 0.00, agree 0.98, reversals 0.0 
+  chunk 1 (race 262.97 min): 0 of 258 labels, buoys bad 0.67, agree 0.83, reversals 0.0 -> fail
+b13: continuation prior: 16 boats, 64 boat-frames from ext_25800_b12 frames 36..39 robust buoy pass: dropping 2 of 9 buoys (moved: not buoys), re-solving 436 of 650 labels, buoys bad 0.00, agree 0.92, reversals 0.0 
+b14: continuation prior: 19 boats, 69 boat-frames from ext_25800_b13 frames 36..39 155 of 345 labels, buoys bad 0.00, agree 0.91, reversals 0.0 
+CONT25800 DONE
+  chunk 2 (race 263.27 min): 98 of 242 labels, buoys bad 0.00, agree 0.81, reversals 0.0 -> PASS
+b13: continuation prior: 16 boats, 64 boat-frames from ext_25800_b12 frames 36..39 robust buoy pass: dropping 2 of 9 buoys (moved: not buoys), re-solving 0 of 650 labels, buoys bad 0.14, agree 0.88, reversals 0.0 
+b14: continuation prior: 19 boats, 69 boat-frames from ext_25800_b13 frames 36..39 187 of 345 labels, buoys bad 0.00, agree 0.86, reversals 0.0 
+CONT25800 DONE
+  chunk 3 (race 263.57 min): 130 of 217 labels, buoys bad 0.00, agree 0.99, reversals 0.0 -> PASS
+  chunk 4 (race 263.87 min): 0 of 245 labels, buoys bad 1.00, agree 0.92, reversals 0.0 -> fail
+    -> carried (no buoys; DINO agrees, realistic turns) 1/2
+  chunk 5 (race 264.17 min): 0 of 69 labels, buoys bad 1.00, agree 0.33, reversals 21.8 -> fail
+  chunk 6 (race 264.47 min): 0 of 157 labels, buoys bad 0.00, agree 0.74, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 945600
+seed 945600 backward (race 262.67 min)
+  chunk b1 (race 262.37 min): 0 of 183 labels, buoys bad 0.00, agree 0.95, reversals 3.1 -> fail
+  chunk b2 (race 262.07 min): 63 of 145 labels, buoys bad 0.00, agree 0.98, reversals 0.0 -> PASS
+  chunk b3 (race 261.77 min): 0 of 204 labels, buoys bad 0.75, agree 0.20, reversals 0.0 -> fail
+  chunk b4 (race 261.47 min): 0 of 230 labels, buoys bad 0.60, agree 0.96, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+BACK DONE 945600
+seed 213000 (race 59.17 min)
+  chunk 1 (race 59.47 min): 251 of 339 labels, buoys bad 0.00, agree 0.89, reversals 0.0 -> PASS
+  chunk 2 (race 59.77 min): 235 of 420 labels, buoys bad 0.00, agree 0.91, reversals 0.0 -> PASS
+  chunk 3 (race 60.07 min): 0 of 372 labels, buoys bad 0.67, agree 0.73, reversals 0.0 -> fail
+  chunk 4 (race 60.37 min): 0 of 367 labels, buoys bad 1.00, agree 0.20, reversals 6.9 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 213000
+seed 213000 backward (race 59.17 min)
+  chunk b1 (race 58.87 min): 0 of 132 labels, buoys bad 1.00, agree 0.51, reversals 0.0 -> fail
+  chunk b2 (race 58.57 min): 0 of 158 labels, buoys bad 0.00, agree 0.70, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+BACK DONE 213000
+seed 452400 (race 125.67 min)
+  camera cut at race 126.18 min
+  chunk 1a (pre-cut, 26 frames): 119 of 191 labels, buoys bad 0.00, agree 0.91, reversals 0.0 -> PASS
+  chunk 1 (post-cut): 0 of 237 labels, buoys bad 0.60, agree 0.89, reversals 0.0 -> fail
+  cut stitched: 5 of 7 post-cut boats matched (pre-cut 9), rotation -1 deg, scale 0.83, residual 1.7 m
+  camera cut at race 126.55 min
+  chunk 2a (pre-cut, 8 frames): labels: 0 of 0 (solve stopped early: too few boats or a failed stage) -> fail
+  chunk 2 (post-cut): 0 of 97 labels, buoys bad 1.00, agree 0.45, reversals 0.0 -> fail
+  
+  stitch failed -> stop
+EXTEND DONE 452400
+seed 452400 backward (race 125.67 min)
+  chunk b1 (race 125.37 min): 272 of 344 labels, buoys bad 0.00, agree 0.83, reversals 0.0 -> PASS
+  chunk b2 (race 125.07 min): 0 of 399 labels, buoys bad 0.50, agree 0.68, reversals 0.0 -> fail
+  camera cut inside chunk b3 (race 124.77 min) -> stop
+BACK DONE 452400
+seed 946800 (race 263.0 min)
+  chunk 1 (race 263.3 min): 0 of 243 labels, buoys bad 0.00, agree 0.69, reversals 7.3 -> fail
+  chunk 2 (race 263.6 min): 0 of 239 labels, buoys bad 0.50, agree 0.95, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+EXTEND DONE 946800
+seed 25800 backward (race 7.17 min)
+  chunk b1 (race 6.87 min): 218 of 297 labels, buoys bad 0.10, agree 0.95, reversals 0.0 -> PASS
+  chunk b2 (race 6.57 min): 130 of 190 labels, buoys bad 0.00, agree 0.97, reversals 0.0 -> PASS
+  chunk b3 (race 6.27 min): 155 of 197 labels, buoys bad 0.00, agree 0.97, reversals 0.0 -> PASS
+  chunk b4 (race 5.97 min): 0 of 423 labels, buoys bad 0.50, agree 0.47, reversals 9.5 -> fail
+  chunk b5 (race 5.67 min): 0 of 272 labels, buoys bad 0.50, agree 0.67, reversals 0.0 -> fail
+  two failing chunks in a row -> stop
+BACK DONE 25800
+ROUND3 DONE
+=== queue 5: 24000 forward, 189600 forward resume
+seed 24000 (race 6.67 min)
+Terminated
+seed 189600 (race 52.67 min)
+  chunk 2 (race 53.27 min): 0 of 226 labels, buoys bad 1.00, agree 0.98, reversals 0.0 -> fail
+    -> carried (no buoys; DINO agrees, realistic turns) 1/2
+  chunk 3 (race 53.57 min): 91 of 230 labels, buoys bad 0.00, agree 0.91, reversals 0.0 -> PASS
+  camera cut at race 53.98 min
+  chunk 4a (pre-cut, 13 frames): 30 of 57 labels, buoys bad 0.00, agree 0.97, reversals 0.0 -> PASS
+  chunk 4 (post-cut): 0 of 186 labels, buoys bad 1.00, agree 0.80, reversals 0.0 -> fail
+  cut NOT stitched: best consensus 0 boats (need 3); pre 5, post 6 boats, 7 identity candidates
+  stitch failed -> stop
+EXTEND DONE 189600
+QUEUE5 DONE
+189600_1: robust buoy pass: dropping 1 of 5 buoys (moved: not buoys), re-solving 131 of 175 labels, buoys bad 0.00, agree 1.00, reversals 0.0 
+189600_2: 0 of 226 labels, buoys bad 1.00, agree 0.98, reversals 0.0 
+189600_3: 106 of 230 labels, buoys bad 0.00, agree 0.89, reversals 0.0 
+189600_4a: 28 of 57 labels, buoys bad 0.00, agree 0.90, reversals 0.0 
+CONT189600 DONE
+=== re-solve all failing segments
+seg 1069800: 0 of 215 labels, buoys bad 0.00, agree 0.95, reversals 1.5 
+seg 1071600: 0 of 276 labels, buoys bad 1.00, agree 0.81, reversals 1.5 
+seg 1075200: 0 of 239 labels, buoys bad 0.00, agree 0.87, reversals 9.1 
+seg 109800: 0 of 224 labels, buoys bad 0.00, agree 0.25, reversals 0.0 
+seg 111000: 0 of 260 labels, buoys bad 1.00, agree 0.48, reversals 10.9 
+seg 112200: 0 of 382 labels, buoys bad 0.33, agree 0.70, reversals 0.0 
+seg 113400: 93 of 236 labels, buoys bad 0.00, agree 0.96, reversals 0.0 
+seg 121200: 0 of 172 labels, buoys bad 1.00, agree 0.56, reversals 16.3 
+seg 130200: 0 of 227 labels, buoys bad 1.00, agree 0.88, reversals 0.0 
+seg 141000: 0 of 141 labels, buoys bad 0.00, agree 0.00, reversals 111.7 
+seg 143400: 0 of 231 labels, buoys bad 1.00, agree 0.98, reversals 0.0 
+seg 157200: 0 of 224 labels, buoys bad 1.00, agree 0.97, reversals 0.0 
+seg 183000: 0 of 322 labels, buoys bad 1.00, agree 0.67, reversals 13.3 
+seg 184200: robust buoy pass: dropping 1 of 6 buoys (moved: not buoys), re-solving 0 of 271 labels, buoys bad 0.00, agree 0.69, reversals 0.0 
+seg 186000: 0 of 331 labels, buoys bad 0.62, agree 0.72, reversals 9.0 
+seg 190800: 0 of 182 labels, buoys bad 0.50, agree 0.97, reversals 0.0 
+seg 210000: 0 of 215 labels, buoys bad 0.33, agree 0.93, reversals 0.0 
+seg 32400: 0 of 621 labels, buoys bad 0.43, agree 0.88, reversals 3.1 
+seg 342600: robust buoy pass: dropping 1 of 5 buoys (moved: not buoys), re-solving 0 of 719 labels, buoys bad 0.00, agree 0.66, reversals 0.0 
+seg 346800: robust buoy pass: dropping 2 of 7 buoys (moved: not buoys), re-solving 0 of 270 labels, buoys bad 0.40, agree 0.80, reversals 0.0 
+seg 36000: 0 of 216 labels, buoys bad 1.00, agree 0.81, reversals 0.0 
+seg 388200: 0 of 287 labels, buoys bad 0.00, agree 0.76, reversals 0.0 
+seg 4200: 0 of 200 labels, buoys bad 0.00, agree 0.00, reversals 113.1 
+seg 425400: 0 of 157 labels, buoys bad 0.67, agree 0.63, reversals 0.0 
+seg 430800: 0 of 168 labels, buoys bad 1.00, agree 0.50, reversals 10.4 
+seg 432000: 0 of 228 labels, buoys bad 1.00, agree 0.57, reversals 11.5 
+seg 436200: 0 of 279 labels, buoys bad 0.43, agree 0.95, reversals 0.0 
+seg 437400: 0 of 256 labels, buoys bad 0.67, agree 0.94, reversals 0.0 
+seg 442800: 0 of 87 labels, buoys bad 0.00, agree 0.72, reversals 0.0 
+seg 445200: 0 of 203 labels, buoys bad 1.00, agree 0.76, reversals 15.4 
+seg 454800: Traceback (most recent call last): robust buoy pass: dropping 1 of 5 buoys (moved: not buoys), re-solving 0 of 185 labels, buoys bad 0.00, agree 0.80, reversals 0.0 
+seg 63000: 0 of 366 labels, buoys bad 0.00, agree 0.00, reversals 113.3 
+seg 826200: 0 of 209 labels, buoys bad 1.00, agree 0.35, reversals 3.1 
+seg 828000: 0 of 217 labels, buoys bad 0.50, agree 0.51, reversals 7.8 
+seg 829200: 0 of 212 labels, buoys bad 0.00, agree 0.94, reversals 1.5 
+seg 89400: 0 of 167 labels, buoys bad 1.00, agree 0.96, reversals 8.3 
+seg 969000: 0 of 255 labels, buoys bad 0.00, agree 0.87, reversals 3.0 
+seg 99600: 0 of 119 labels, buoys bad 1.00, agree 0.97, reversals 0.0 
+RESOLVE ALL DONE
+=== round 4: sweep seed 113400
+seed 113400 (race 31.5 min)
+  chunk 1 (race 31.8 min): 103 of 250 labels, buoys bad 0.00, agree 0.95, reversals 0.0 -> PASS
+  chunk 2 (race 32.1 min): 0 of 214 labels, buoys bad 1.00, agree 0.94, reversals 0.0 -> fail
+    -> carried (no buoys; DINO agrees, realistic turns) 1/2
+  camera cut at race 32.49 min
+  chunk 3a (pre-cut, 11 frames): labels: 0 of 0 (solve stopped early: too few boats or a failed stage) -> fail
+  chunk 3 (post-cut): 58 of 98 labels, buoys bad 0.00, agree 0.87, reversals 0.0 -> PASS
+  
+  stitch failed -> stop
+EXTEND DONE 113400
+seed 113400 backward (race 31.5 min)
+  camera cut inside chunk b1 (race 31.2 min) -> stop
+BACK DONE 113400
+ROUND4 DONE

@@ -1,0 +1,9 @@
+# Third-party packages imported by the committed scripts (no versions pinned; none were recorded).
+numpy
+scipy
+opencv-python
+torch
+torchvision
+transformers   # SAM 3 (facebook/sam3) and CLIP via Hugging Face; the SAM 3 weights are gated and need your own HF access
+matplotlib
+flask          # heading_label_app.py only

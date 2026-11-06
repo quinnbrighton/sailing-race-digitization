@@ -1,0 +1,5 @@
+train 3183 / test 728 boat-frames (5 held-out segments)
+FT_BLOCKS=0: held-out | heading median 6.6 deg (within 45: 0.97) | mast length 11.0% | heel 3.5 deg | viewing elevation 2.4 deg | heading vs wind 12 deg | identity NN same boat 0.97
+train 3183 / test 728 boat-frames (5 held-out segments)
+FT_BLOCKS=4: held-out | heading median 5.9 deg (within 45: 0.99) | mast length 11.9% | heel 4.0 deg | viewing elevation 3.0 deg | heading vs wind 13 deg | identity NN same boat 0.97
+GEO FT DONE
