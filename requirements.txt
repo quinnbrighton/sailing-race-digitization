@@ -6,4 +6,6 @@ torch
 torchvision
 transformers   # SAM 3 (facebook/sam3) and CLIP via Hugging Face; the SAM 3 weights are gated and need your own HF access
 matplotlib
+timm           # DINOv3 ViT-S/16 backbone (registers/dino_compat.py)
+Pillow
 flask          # heading_label_app.py only
