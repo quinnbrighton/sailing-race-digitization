@@ -143,6 +143,20 @@ The v8 heading register (direction plus confidence A(κ) = I₁(κ)/I₀(κ)) re
 
 *The same clips at heading weight ×1, ×0.1 and ×0.01. The ×0.01 column is close to no heading correction at all, which is why its halves agree.*
 
+## 6. Letting the camera tilt, and a speed prior
+
+**Tilt.** The solve corrected the camera's position and pan at every sample, but kept its tilt at the first estimate. When the drone tilts, a distant boat's range is very sensitive to the angle, so boats were thrown across the map (up to 5% of track samples faster than 5 m/s). `tilt_solve.py` adds a tilt correction per sample: to first order, a point at range r from a camera at height h moves along the line of sight by (h² + r²) / h per radian, which is linear, so it joins the same least-squares solve. With tilt off it reproduces the old solve exactly (checked).
+
+| | Track samples > 5 m/s | Buoy drift | Apparent buoy speed | Held-out split-half (speed) | Self-consistent (held-out) |
+|---|---|---|---|---|---|
+| old guesses, tilt fixed | 1.0% / 4.8% | 8.3 m | 0.71 m/s | 0.51 m/s | 9 / 22 |
+| old guesses, tilt corrected | 0.0% / 0.3% | 7.3 m | 0.45 m/s | 0.31 m/s | 15 / 22 |
+| v8 heading, tilt corrected | 0.1% / 0.2% | 7.4 m | 0.48 m/s | 0.28 m/s | 14 / 22 |
+
+*(First column: buoy clips / held-out clips. A stiff tilt setting, as stiff as pan, beat a flexible one. Logs: `jobs/tilttest.out`.)*
+
+**Speed prior.** With the heading fixing each boat's direction, "speed along that heading equals the v8 speed register" is also a linear constraint, weighted by the register's confidence. If a boat's look says 2 m/s, leftover apparent motion is attributed to the camera. On the buoy clips, a light weight helps on top of tilt: with v8 headings, buoy drift 7.4 → 6.6 m and apparent speed 0.48 → 0.38 m/s. Heavier weights lose most of the gain (`jobs/speedtest.out`). The held-out check of the speed prior was still running when this was written.
+
 ## What is not shown yet
 
 - **otr2026.** v8 helps the wtr2024 footage and makes otr2026 no better, sometimes worse. The labels v8 rejects in training cluster there too (the worst fifth of clips hold 39% of rejections; 5 of the worst 6 are otr2026). It is not settled whether the labels or v8 are wrong there.
