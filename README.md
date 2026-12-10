@@ -1,8 +1,6 @@
-# Sailing Race Digitization (post-class work)
+# Sailing Race Digitization
 
 Turn single-shot drone footage of a sailing race into per-boat tracks with heading, and place the boats on a water-plane map. Boats are found and segmented with SAM 3, fitted with a 3D boat mesh, and described by DINOv2 features. Those features are further trained without labels (DINO plus iBOT objectives) on crops of the boats themselves.
-
-This project grew out of a Brown CSCI 1430 final project. This repository contains only the work done after the class ended, which was carried out individually. Nothing from the course handouts, report, or starter code is included.
 
 **Status: research code, not a packaged tool.** It was developed as many small scripts against local data. The footage, model weights, and intermediate caches are not in this repository, so the pipeline cannot be re-run from a clone. Every number below is copied from a file in this repository, and the source is listed next to it. Paths in the scripts were anonymised to `/path/to/workspace`.
 
