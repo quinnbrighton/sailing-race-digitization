@@ -22,11 +22,11 @@ That makes the registers testable. Turn the heading dial by hand, ask the model 
 
 ### The appearance code: what's left once direction is taken out
 
-If direction really lives in the register, the appearance code should carry the boat's look and not its direction. Sliding the code from one boat to another while holding the heading fixed tests that:
+If direction really lives in the register, the appearance code should hold everything else, including how the sail is trimmed. To test that, hold the heading dial fixed and slide the code from a boat with its sail eased all the way out to one with its sail sheeted all the way in:
 
-![Blending the appearance code between two boats while the heading stays fixed](docs/media/code_blend.gif)
+![Blending the appearance code from a sail-out boat to a sail-in boat while the heading stays fixed](docs/media/code_blend.gif)
 
-*The code slides from boat A to boat B and back. In each row the heading register is held fixed (crossing the view, top; coming toward the camera at an angle, bottom). The sail shape stays put, set by the dial, while the feature pattern changes from one boat's to the other's.*
+*Two real boats crossing the view: A with the sail eased all the way out (edge-on to the camera), B with it sheeted all the way in (broadside). In each row the heading register is held fixed (crossing the view, top; coming toward the camera at an angle, bottom). As the code slides from A to B, the redrawn sail opens from edge-on to broadside and the feature pattern changes with it. The direction stays put. The model has split "which way the boat is going" (register) from "how its sail is set" (code).*
 
 Getting there took eight versions. In early ones the decoder ignored the heading dial and read the exact sail shape straight out of the appearance code, because that was more accurate. The fix was to close that route: the code has to stay the same for one boat across seconds of video, and an adversary network tries to read heading from it while the code is trained to make that hard. (It isn't perfect: a probe can still read heading from the code to about 25°.) Turning the dial now moves the redrawn sail 24 px, up from 2 px.
 

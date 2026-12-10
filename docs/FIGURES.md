@@ -24,4 +24,4 @@ Every figure committed under `docs/figs/`, in the order the story uses them. No 
 | `../media/tracks_keypoints.gif` | Tracks with sail keypoints on the footage next to the live map | earlier pipeline (`boat_track_video_nobuoy.py`) | technical write-up |
 | `../media/solve.gif`, `solve_*.mp4` | Buoy clips: zoomed footage and the map (v8 heading, tilt correction, speed prior) with drone position, view cone, height/tilt and solver settings; box, low-threshold and bridged gap fills | `registers/v8_video_final.py` | front page |
 | `../media/register_turn.gif` | Held-out boats: the heading register swept 360°, redrawn sail and feature map | `registers/interp_anims.py` | front page |
-| `../media/code_blend.gif` | Appearance code blended between two boats with the heading register fixed | `registers/interp_anims.py` | front page |
+| `../media/code_blend.gif` | Appearance code blended from a sail-out boat to a sail-in boat with the heading register fixed: the sail opens edge-on to broadside | `registers/interp_anims.py` | front page |

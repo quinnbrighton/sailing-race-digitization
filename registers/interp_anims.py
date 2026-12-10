@@ -8,6 +8,7 @@ python interp_anims.py CKPT OUT_DIR
 from __future__ import annotations
 
 import io
+import os
 import sys
 
 import matplotlib
@@ -107,7 +108,19 @@ def main() -> None:
     sgn, _ = sideways_sign(d); rw, lw = ("right", "left") if sgn > 0 else ("left", "right")
     base = net.tok_base.cpu().numpy()
 
+    only = os.environ.get("ONLY", "")
     # 1. heading register turn
+    if only not in ("", "turn"):
+        pass
+    else:
+        turn(net, d, x, edges, base, rw, lw, out)
+    if only in ("", "blend"):
+        blend(net, d, x, edges, base, out)
+    if only == "":
+        space(net, d, rw, lw, out)
+
+
+def turn(net, d, x, edges, base, rw, lw, out) -> None:
     idx = pick_boats(d, 3, 3); bt = d.batch(np.array(idx)); angles = np.arange(0, 360, 5)
     with torch.no_grad():
         e = encode(net, bt); sweep = [decode(net, e, hvec(a, len(idx))) for a in angles]
@@ -128,8 +141,10 @@ def main() -> None:
         frames.append(to_frame(fig))
     save_gif(frames, f"{out}/register_turn.gif", 90)
 
-    # 2. appearance code blend, heading fixed
-    pair = pick_boats(d, 2, 11); bp = d.batch(np.array(pair))
+
+def blend(net, d, x, edges, base, out) -> None:
+    pair = [int(v) for v in os.environ["PAIR"].split(",")] if "PAIR" in os.environ else pick_boats(d, 2, 11)
+    names = os.environ.get("NAMES", "boat A|boat B").split("|"); bp = d.batch(np.array(pair))
     alphas = np.r_[np.linspace(0, 1, 30), np.ones(6), np.linspace(1, 0, 30), np.zeros(6)]; heads = (90, 200)
     with torch.no_grad():
         ep = encode(net, bp); outs = []
@@ -149,18 +164,19 @@ def main() -> None:
             w = 1 - al if side == 0 else al
             for s in ax.spines.values():
                 s.set_color(ORANGE); s.set_linewidth(1 + 4 * w)
-            ax.set_title(f"boat {'AB'[side]}", color=INK)
+            ax.set_title(names[side], color=INK, fontsize=11)
         for r, h in enumerate(heads):
             a1 = fig.add_subplot(gs[r, 2]); a1.set_facecolor(BG); mesh(a1, kp[r], edges, BLUE); clean(a1)
             a2 = fig.add_subplot(gs[r, 3]); a2.imshow(col2(tok[r]), interpolation="bilinear"); clean(a2)
             a1.set_ylabel(f"heading {h}°", color=INK2, fontsize=10)
         bar = fig.add_axes([0.3, 0.04, 0.4, 0.03]); bar.barh([0], [al], color=ORANGE, height=1); bar.set_xlim(0, 1); bar.set_yticks([]); bar.set_xticks([0, 1]); bar.set_xticklabels(["A", "B"])
-        fig.text(0.02, 0.97, "Swapping a boat's look, keeping its direction", fontsize=16, color=INK, va="top")
-        fig.text(0.02, 0.905, "The appearance code slides from boat A to boat B. The heading register is held fixed in each row,\nso the sail shape follows the dial while the token pattern (the boat's look) changes.", fontsize=10.5, color=INK2, va="top")
+        fig.text(0.02, 0.97, os.environ.get("TITLE", "Swapping a boat's look, keeping its direction"), fontsize=16, color=INK, va="top")
+        fig.text(0.02, 0.905, os.environ.get("SUB", "The appearance code slides from boat A to boat B. The heading register is held fixed in each row.").replace("\\n", "\n"), fontsize=10.5, color=INK2, va="top")
         frames.append(to_frame(fig))
     save_gif(frames, f"{out}/code_blend.gif", 80)
 
-    # 3. code space
+
+def space(net, d, rw, lw, out) -> None:
     te = d.test[d.head_ok[d.test]]; codes, heads_deg = [], []
     with torch.no_grad():
         for a in range(0, len(te), 256):
