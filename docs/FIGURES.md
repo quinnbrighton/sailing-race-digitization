@@ -21,7 +21,7 @@ Every figure committed under `docs/figs/`, in the order the story uses them. No 
 | `deck_v8_solves_scaled.png` | The same clips at heading weight ×1, ×0.1 and ×0.01 | `registers/v8_solve_fig.py` (`SCALES=1,0.1,0.01`) | §5 |
 
 `fig2_checkpoints.png` comes from the earlier backbone evaluation. Its script is not in this repository.
-| `fig53_topdown_150s.png` | 151 s of a race placed on the water, with the water-fixed grid on the footage and the map | earlier pipeline (`kp_topdown.py`) | front page |
-| `fig90_stitched_dotted_wtr2024d1b_94000.png` | End of a start sequence: boxes on the footage and the matching top-down tracks, buoys as orange dots | earlier pipeline (`boat_stitch_nobuoy.py` video) | front page |
-| `../media/solve_tilt_speed.gif`, `solve_tilt_speed_*.mp4` | Buoy clips: zoomed footage, v8 map with tilt fixed, v8 map with tilt correction and speed prior; lost boats kept at last known spot | `registers/v8_video_tilt.py` | front page |
 | `../media/tracks_keypoints.gif` | Tracks with sail keypoints on the footage next to the live map | earlier pipeline (`boat_track_video_nobuoy.py`) | technical write-up |
+| `../media/solve.gif`, `solve_*.mp4` | Buoy clips: zoomed footage and the map (v8 heading, tilt correction, speed prior) with drone position, view cone, height/tilt and solver settings; box, low-threshold and bridged gap fills | `registers/v8_video_final.py` | front page |
+| `../media/register_turn.gif` | Held-out boats: the heading register swept 360°, redrawn sail and feature map | `registers/interp_anims.py` | front page |
+| `../media/code_blend.gif` | Appearance code blended between two boats with the heading register fixed | `registers/interp_anims.py` | front page |
