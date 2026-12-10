@@ -2,9 +2,9 @@
 
 **One drone video of a sailing race in, a live top-down map of every boat out**: where each boat is, which way it's heading and how fast it's going. There is no GPS on the boats and no camera calibration, just the broadcast footage.
 
-![Race footage with every boat tracked, next to the top-down map the system builds](docs/media/solve_v8_vs_current.gif)
+![Race footage with every boat tracked, next to the top-down map the system builds](docs/media/solve_tilt_speed.gif)
 
-*Left: the footage, with every boat found and numbered. Right: the map the system works out from the video alone, shown with two versions of the method side by side. The red ring is a buoy anchored to the bottom. If the map is right it stays put, and that's how the results are checked. [Full 60-second video](docs/media/solve_v8_vs_current_full.mp4).*
+*Left: the footage, zoomed to follow the fleet, with every boat found and numbered. Middle and right: the map the system works out from the video alone, before and after letting it correct the drone's tilt and use each boat's predicted speed. A hollow marker is a boat that has dropped out of view, kept at its last known spot. The red ring is a buoy anchored to the bottom: if the map is right it stays put, and that's how the results are checked. Full videos: [this clip](docs/media/solve_tilt_speed_wtr2024d1b_94000.mp4), [a second race](docs/media/solve_tilt_speed_otr2026_28000.mp4), [a third](docs/media/solve_tilt_speed_otr2026_85000.mp4).*
 
 ## What it does
 
@@ -57,4 +57,4 @@ The buoy clips shown here were part of the model's training data. That's by desi
 - [Pipeline reference](docs/PIPELINE.md): the earlier pipeline (SAM 3 segmentation, mesh fitting, DINO training, tracking) and its commands.
 - [Reproducing the experiments](docs/REPRODUCE_REGISTERS.md) and the [figure index](docs/FIGURES.md). The code is in [`registers/`](registers/).
 
-*Footage note: the race footage previews in this page come from broadcast video whose redistribution rights aren't clear. They are included only while this repository is private.*
+*Footage note: the short race footage previews on this page come from broadcast race video and are shown to illustrate the method.*

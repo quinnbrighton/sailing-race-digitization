@@ -122,4 +122,4 @@ The original working directory holds 542 scripts in this folder; 412 of them (on
 
 ## Data note
 
-The footage is not included. It is race video whose redistribution rights are not clear, so no frames, crops, masks or images of boats are committed, except the short footage previews on the front page and in `docs/media/`, included only while the repository is private.
+The footage is not included. It is race video whose redistribution rights are not clear, so no frames, crops, masks or images of boats are committed, except the short footage previews on the front page and in `docs/media/`.
