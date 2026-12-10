@@ -43,6 +43,15 @@ The tracks matter to this training only in that `--pair track` takes the second 
 
 The checkpoint `ibot_chain_s08000.pt` (not included) is the backbone that `seq_pipeline_fast.sh` passes to `tip_embed.py` and `dino_landmarks.py`.
 
+## Shaping the encoding spaces (December 2026)
+
+Later work made the boat features interpretable: a register model on frozen DINOv3 tokens with a heading you can read and turn, a speed with a confidence, and a small appearance code (v1 to v8). The v8 heading was then fed back into the no-buoy camera solve. On 22 held-out clips, direction disagreement between the half-solves fell from 11.9° to 9.7°, and self-consistent clips rose from 9 to 13.
+
+- Write-up: [docs/ENCODING_SPACES.md](docs/ENCODING_SPACES.md)
+- Commands to re-run it: [docs/REPRODUCE_REGISTERS.md](docs/REPRODUCE_REGISTERS.md)
+- Figures: [docs/FIGURES.md](docs/FIGURES.md)
+- Code: [`registers/`](registers/)
+
 ## Setup
 
 Python 3.11 was used. `pip install -r requirements.txt`. SAM 3 is loaded from `facebook/sam3` through Hugging Face `transformers`; access to those weights is gated and must be requested separately. A CUDA GPU is needed for SAM 3 and the training scripts. Edit `/path/to/workspace` in the scripts to the directory where you keep the data. The scripts expect the same layout as this repository (`sam3_autolabel/`, `harvest_night/`, and a `harvest_run/` directory for outputs). `boat_template_fit.json` and `boat_template_cfj.json` at the root are the mesh dimensions and are required by `build_boat_mesh.py`.
